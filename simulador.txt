@@ -1,0 +1,29 @@
+Resumo Analítico da Entrevista – Candidato: Evandro
+📌 Experiência Técnica
+Projeto Real: Desenvolvimento de site para assistência técnica utilizando HTML, CSS, JavaScript e Bootstrap.
+
+Resultado: Projeto simples, com poucas interações em JavaScript, mas funcional e satisfatório.
+
+React.js: Ainda sem experiência prática, reconhece a necessidade de aprendizado futuro.
+
+🎯 Postura em Feedback
+Demonstra abertura e maturidade ao receber feedback.
+
+Testa sugestões antes de implementar, garantindo que melhorias sejam aplicadas de forma consciente.
+
+🧩 Resolução de Problemas
+Primeira abordagem: pesquisa em comunidades técnicas como Stack Overflow.
+
+Caso não encontre solução, recorre a profissionais mais experientes, mostrando humildade e disposição para aprender.
+
+🤝 Soft Skills Evidenciadas
+Pensamento analítico: Estrutura a forma de aplicar feedback e resolver problemas.
+
+Boa comunicação: Explica de forma clara suas experiências e processos.
+
+Aceitação de feedbacks: Postura construtiva e aberta a evolução.
+
+Colaboração: Reconhece o valor de aprender com colegas mais experientes.
+
+📊 Conclusão:  
+Evandro apresenta perfil sólido para uma vaga Front End Júnior, com experiência prática inicial em projetos reais, boa base em tecnologias fundamentais e forte disposição para aprender novas ferramentas como React.js. . Suas soft skills reforçam a capacidade de crescimento rápido em equipe, tornando-o um candidato promissor para ambientes colaborativos e de aprendizado contínuo.
